@@ -1,0 +1,247 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap');
+
+@layer base {
+  :root {
+    /* Premium Skincare Palette - Elevated */
+    --background: 40 20% 98%;
+    --foreground: 30 10% 12%;
+
+    --card: 40 25% 96%;
+    --card-foreground: 30 10% 12%;
+
+    --popover: 40 20% 98%;
+    --popover-foreground: 30 10% 12%;
+
+    /* Sage Green - Primary brand color */
+    --primary: 150 28% 38%;
+    --primary-foreground: 40 20% 98%;
+
+    /* Warm Beige - Secondary */
+    --secondary: 35 35% 90%;
+    --secondary-foreground: 30 10% 18%;
+
+    /* Muted Olive */
+    --muted: 80 12% 88%;
+    --muted-foreground: 30 10% 42%;
+
+    /* Cream Accent */
+    --accent: 38 40% 94%;
+    --accent-foreground: 30 10% 18%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 35 25% 90%;
+    --input: 35 25% 90%;
+    --ring: 150 28% 38%;
+
+    --radius: 1rem;
+
+    /* Custom brand colors - Refined */
+    --cream: 40 35% 97%;
+    --cream-dark: 38 30% 94%;
+    --sage: 150 28% 38%;
+    --sage-light: 150 25% 94%;
+    --sage-glow: 150 30% 85%;
+    --beige: 35 35% 90%;
+    --beige-dark: 30 25% 78%;
+    --olive: 80 18% 32%;
+    --nude: 25 30% 92%;
+    --warm-gray: 30 10% 42%;
+
+    /* Premium Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(40 35% 97%) 0%, hsl(38 40% 94%) 50%, hsl(35 35% 92%) 100%);
+    --gradient-card: linear-gradient(165deg, hsl(0 0% 100% / 0.8) 0%, hsl(40 25% 96% / 0.6) 100%);
+    --gradient-sage: linear-gradient(135deg, hsl(150 28% 38%) 0%, hsl(150 25% 45%) 100%);
+    --gradient-glow: radial-gradient(ellipse at center, hsl(150 30% 85% / 0.4) 0%, transparent 70%);
+    --gradient-section: linear-gradient(180deg, hsl(40 20% 98%) 0%, hsl(38 30% 95%) 100%);
+    --gradient-glass: linear-gradient(135deg, hsl(0 0% 100% / 0.7) 0%, hsl(0 0% 100% / 0.3) 100%);
+    
+    /* Premium Shadows - Deeper & Softer */
+    --shadow-xs: 0 1px 2px hsl(30 20% 20% / 0.04);
+    --shadow-soft: 0 4px 20px -4px hsl(30 20% 20% / 0.06), 0 2px 8px -2px hsl(30 20% 20% / 0.04);
+    --shadow-medium: 0 12px 40px -8px hsl(30 20% 20% / 0.08), 0 4px 12px -2px hsl(30 20% 20% / 0.04);
+    --shadow-elevated: 0 24px 60px -16px hsl(30 20% 20% / 0.12), 0 8px 24px -4px hsl(30 20% 20% / 0.06);
+    --shadow-glow: 0 0 40px -8px hsl(150 30% 50% / 0.25);
+    --shadow-glow-sm: 0 0 20px -4px hsl(150 30% 50% / 0.2);
+
+    /* Glassmorphism */
+    --glass-bg: hsl(0 0% 100% / 0.6);
+    --glass-border: hsl(0 0% 100% / 0.3);
+    --glass-blur: blur(20px);
+    --glass-blur-lg: blur(40px);
+
+    /* Typography */
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Inter', system-ui, sans-serif;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 30 15% 8%;
+    --foreground: 40 20% 95%;
+    --card: 30 12% 12%;
+    --card-foreground: 40 20% 95%;
+    --popover: 30 15% 8%;
+    --popover-foreground: 40 20% 95%;
+    --primary: 150 30% 55%;
+    --primary-foreground: 30 15% 8%;
+    --secondary: 30 15% 18%;
+    --secondary-foreground: 40 20% 95%;
+    --muted: 30 10% 22%;
+    --muted-foreground: 40 15% 65%;
+    --accent: 35 20% 18%;
+    --accent-foreground: 40 20% 95%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 30 12% 20%;
+    --input: 30 12% 20%;
+    --ring: 150 30% 55%;
+    --glass-bg: hsl(30 15% 12% / 0.6);
+    --glass-border: hsl(0 0% 100% / 0.1);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-serif);
+    @apply font-medium tracking-tight;
+  }
+
+  /* Hide scrollbar for horizontal scroll areas */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@layer components {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* Premium gradient backgrounds */
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .gradient-section {
+    background: var(--gradient-section);
+  }
+
+  .gradient-sage {
+    background: var(--gradient-sage);
+  }
+
+  /* Glassmorphism Card */
+  .glass-card {
+    background: var(--glass-bg);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--glass-border);
+  }
+
+  .glass-card-strong {
+    background: hsl(0 0% 100% / 0.75);
+    backdrop-filter: var(--glass-blur-lg);
+    -webkit-backdrop-filter: var(--glass-blur-lg);
+    border: 1px solid hsl(0 0% 100% / 0.5);
+  }
+
+  /* Premium shadows */
+  .shadow-xs {
+    box-shadow: var(--shadow-xs);
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-medium {
+    box-shadow: var(--shadow-medium);
+  }
+
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+
+  .shadow-glow-sm {
+    box-shadow: var(--shadow-glow-sm);
+  }
+
+  /* Hover lift effect */
+  .hover-lift {
+    @apply transition-all duration-500 ease-out;
+  }
+  .hover-lift:hover {
+    @apply -translate-y-1;
+    box-shadow: var(--shadow-elevated);
+  }
+
+  /* Button glow on hover */
+  .btn-glow {
+    @apply transition-all duration-300;
+  }
+  .btn-glow:hover {
+    box-shadow: var(--shadow-glow-sm);
+  }
+}
+
+@layer utilities {
+  .font-serif {
+    font-family: var(--font-serif);
+  }
+
+  .font-sans {
+    font-family: var(--font-sans);
+  }
+
+  /* Refined letter spacing for luxury typography */
+  .tracking-luxury {
+    letter-spacing: -0.02em;
+  }
+
+  .tracking-wide-luxury {
+    letter-spacing: 0.15em;
+  }
+}
